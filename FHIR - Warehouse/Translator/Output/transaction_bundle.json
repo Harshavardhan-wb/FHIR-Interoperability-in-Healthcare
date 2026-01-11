@@ -1,0 +1,129 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:f4bda901-3ba2-475e-b0ab-a66b37b172cb",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "f4bda901-3ba2-475e-b0ab-a66b37b172cb",
+        "identifier": [
+          {
+            "system": "http://example.org/rmhc/patient-id",
+            "value": "RMHC001"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1999-03-14",
+        "active": true
+      },
+      "request": {
+        "method": "POST",
+        "url": "Patient"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "text": "Body Weight"
+        },
+        "subject": {
+          "reference": "urn:uuid:f4bda901-3ba2-475e-b0ab-a66b37b172cb"
+        },
+        "valueQuantity": {
+          "value": 62.0,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f4b5ff5f-4bd5-4c02-958c-5bbbb6ad4c13",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "f4b5ff5f-4bd5-4c02-958c-5bbbb6ad4c13",
+        "identifier": [
+          {
+            "system": "http://example.org/rmhc/patient-id",
+            "value": "RMHC002"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2001-07-22",
+        "active": true
+      },
+      "request": {
+        "method": "POST",
+        "url": "Patient"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "text": "Body Weight"
+        },
+        "subject": {
+          "reference": "urn:uuid:f4b5ff5f-4bd5-4c02-958c-5bbbb6ad4c13"
+        },
+        "valueQuantity": {
+          "value": 55.0,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:818721cc-985f-48e6-9925-dc6e56d02b97",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "818721cc-985f-48e6-9925-dc6e56d02b97",
+        "identifier": [
+          {
+            "system": "http://example.org/rmhc/patient-id",
+            "value": "RMHC003"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1997-11-05",
+        "active": true
+      },
+      "request": {
+        "method": "POST",
+        "url": "Patient"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "text": "Body Weight"
+        },
+        "subject": {
+          "reference": "urn:uuid:818721cc-985f-48e6-9925-dc6e56d02b97"
+        },
+        "valueQuantity": {
+          "value": 70.0,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    }
+  ]
+}

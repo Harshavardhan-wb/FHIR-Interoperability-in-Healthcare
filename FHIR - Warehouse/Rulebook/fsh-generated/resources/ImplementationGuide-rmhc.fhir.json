@@ -1,0 +1,48 @@
+{
+  "resourceType": "ImplementationGuide",
+  "id": "rmhc.fhir",
+  "url": "http://example.org/rmhc/ImplementationGuide/rmhc.fhir",
+  "version": "1.0.0",
+  "name": "RMHC_FHIR_Profiles",
+  "status": "draft",
+  "packageId": "rmhc.fhir",
+  "fhirVersion": [
+    "4.0.1"
+  ],
+  "definition": {
+    "resource": [
+      {
+        "reference": {
+          "reference": "StructureDefinition/rmhc-observation"
+        },
+        "name": "RMHC Observation Profile",
+        "description": "Observation profile for clinical measurements migrated from RMHC legacy data.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/rmhc-patient"
+        },
+        "name": "RMHC Patient Profile",
+        "description": "Custom Patient profile derived from RMHC legacy system to standardize demographic data during migration.",
+        "exampleBoolean": false
+      }
+    ],
+    "page": {
+      "nameUrl": "toc.html",
+      "title": "Table of Contents",
+      "generation": "html",
+      "page": []
+    },
+    "parameter": [
+      {
+        "code": "copyrightyear",
+        "value": "2026"
+      },
+      {
+        "code": "releaselabel",
+        "value": "ci-build"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "outputFile": "StructureDefinition-rmhc-observation.json",
+    "fshName": "RMHCObservation",
+    "fshType": "Profile",
+    "fshFile": "ObservationProfile.fsh",
+    "startLine": 1,
+    "endLine": 23
+  },
+  {
+    "outputFile": "StructureDefinition-rmhc-patient.json",
+    "fshName": "RMHCPatient",
+    "fshType": "Profile",
+    "fshFile": "PatientProfile.fsh",
+    "startLine": 1,
+    "endLine": 16
+  }
+]

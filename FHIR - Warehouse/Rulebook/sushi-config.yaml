@@ -1,0 +1,8 @@
+id: rmhc.fhir
+canonical: http://example.org/rmhc
+name: RMHC_FHIR_Profiles
+status: draft
+version: 1.0.0
+fhirVersion: 4.0.1
+copyrightYear: 2026
+releaseLabel: ci-build

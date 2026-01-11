@@ -1,0 +1,3 @@
+Output File                                Name             Type     FSH File                Lines
+StructureDefinition-rmhc-observation.json  RMHCObservation  Profile  ObservationProfile.fsh  1 - 23
+StructureDefinition-rmhc-patient.json      RMHCPatient      Profile  PatientProfile.fsh      1 - 16
